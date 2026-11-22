@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "作問とコンテスト開催を振り返る"
-date: 2026-06-06
+date: 2026-11-22
 tags: [競プロ]
 description: ""
 ---
