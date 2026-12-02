@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "アプリ 河川(Kasen)をご紹介"
-date: 2026-12-06
+date: 2026-12-02
 tags: [UX設計]
 description: "人の生活習慣に即したリマインダーを開発しています。"
 ---
